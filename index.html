@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="stylesheet" href="style.css?v=20260921.4">
+  <link rel="stylesheet" href="style.css?v=20261224">
 </head>
 <body>
   <a class="skip-link" href="#content">Přeskočit na obsah</a>
@@ -58,6 +58,7 @@
       </a>
       <nav class="desktop-nav" aria-label="Hlavní navigace">
         <a href="#sluzby" data-i18n="nav.services">Služby</a>
+        <a href="#vas-hlas" data-i18n="nav.voice">Váš hlas</a>
         <a href="#prace" data-i18n="nav.work">Projekty</a>
         <a href="#postup" data-i18n="nav.process">Postup</a>
         <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
@@ -76,6 +77,7 @@
     </div>
     <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobilní navigace" data-mobile-nav>
       <a href="#sluzby" data-i18n="nav.services">Služby</a>
+      <a href="#vas-hlas" data-i18n="nav.voice">Váš hlas</a>
       <a href="#prace" data-i18n="nav.work">Projekty</a>
       <a href="#postup" data-i18n="nav.process">Postup</a>
       <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
@@ -225,10 +227,70 @@
       </div>
     </section>
 
+    <section class="section voice-section" id="vas-hlas" aria-labelledby="voice-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="section-index">03 <span data-i18n="index.voice">Váš hlas</span></p>
+          <div><p class="eyebrow"><span></span><span data-i18n="voice.eyebrow">Na vývoji se podílíte</span></p><h2 id="voice-title" data-i18n="voice.title">Vývoj, do kterého můžete mluvit.</h2><p class="voice-lead" data-i18n="voice.lead">V aplikaci od nás máte tlačítko. Kdokoli z vašich lidí jím ukáže, co má být jinak, a pak sleduje, jak se to mění. Bez dlouhých e-mailů a čekání na schůzku.</p></div>
+        </div>
+
+        <div class="voice-story reveal" data-voice-story>
+          <ol class="voice-steps">
+            <li><button type="button" data-voice-step aria-current="step"><span class="voice-step-number">01</span><strong data-i18n="voice.step1.title">Někoho z vašich lidí něco zdržuje</strong><span class="voice-step-text"><span data-i18n="voice.step1.text">Skladník má rukavice a do malého tlačítka se netrefí. Ví to jen on, protože s aplikací pracuje celý den.</span></span></button></li>
+            <li><button type="button" data-voice-step><span class="voice-step-number">02</span><strong data-i18n="voice.step2.title">Ukáže na to a napíše větu</strong><span class="voice-step-text"><span data-i18n="voice.step2.text">Snímek obrazovky i označené místo se přiloží samy. Nikdo nemusí nic složitě popisovat.</span></span></button></li>
+            <li><button type="button" data-voice-step><span class="voice-step-number">03</span><strong data-i18n="voice.step3.title">Vidí, že se to řeší</strong><span class="voice-step-text"><span data-i18n="voice.step3.text">Žádné ticho. Každý podnět má svůj stav a naše odpovědi jsou hned u něj.</span></span></button></li>
+            <li><button type="button" data-voice-step><span class="voice-step-number">04</span><strong data-i18n="voice.step4.title">Vyzkouší to a rozhodne</strong><span class="voice-step-text"><span data-i18n="voice.step4.text">Funguje, nebo nefunguje. Hotovo je teprve ve chvíli, kdy to potvrdí ten, kdo si o změnu řekl.</span></span></button></li>
+            <li><button type="button" data-voice-step><span class="voice-step-number">05</span><strong data-i18n="voice.step5.title">A aplikace je zase o kus víc vaše</strong><span class="voice-step-text"><span data-i18n="voice.step5.text">Velké tlačítko, na které se trefí i v rukavicích. Z jedné věty od člověka ze skladu.</span></span></button></li>
+          </ol>
+          <div class="voice-stage">
+            <div class="voice-device">
+              <div class="voice-phone">
+                <img src="images/uvf/sklad-1-aplikace.webp" width="780" height="1520" alt="Mobilní aplikace skladu s malým tlačítkem Potvrdit příjem" loading="lazy" class="is-on">
+                <img src="images/uvf/sklad-4-komentar.webp" width="780" height="1520" alt="Okno připomínky s textem Tlačítko prosím větší, v rukavicích se do něj netrefím" loading="lazy">
+                <img src="images/uvf/sklad-6-resi-se.webp" width="780" height="1520" alt="Seznam připomínek, připomínka je ve stavu Řeší se" loading="lazy">
+                <img src="images/uvf/sklad-7-nasazeno.webp" width="780" height="1520" alt="Nasazená změna s tlačítky Funguje a Nefunguje" loading="lazy">
+                <img src="images/uvf/sklad-9-po-zmene.webp" width="780" height="1520" alt="Aplikace skladu s velkým tlačítkem Potvrdit příjem" loading="lazy">
+              </div>
+              <p class="voice-say" data-voice-say data-i18n="voice.say1">„V rukavicích se do něj netrefím.“</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="voice-try-heading reveal">
+          <h3><span data-i18n="voice.try.before">Teď vy. Ukažte,</span> <span class="voice-mark"><i data-i18n="voice.try.label" aria-hidden="true">váš nápad</i><span data-i18n="voice.try.mark">co změnit.</span><b aria-hidden="true">1</b></span></h3>
+          <p class="voice-lead" data-i18n="voice.try.lead">Klepněte v ukázce na cokoli, co byste udělali jinak, a sledujte, co se stane.</p>
+        </div>
+        <div class="voice-play reveal" data-voice-play>
+          <div class="voice-window" data-voice-window>
+            <div class="voice-window-bar"><i></i><i></i><i></i><span data-i18n="voice.app.name">Ukázková aplikace</span><strong data-voice-bar></strong></div>
+            <div class="voice-app" data-voice-app>
+              <div class="voice-app-title" data-voice-part="title" role="button" tabindex="0"><span data-voice-app-title data-i18n="voice.app.title">Objednávky</span></div>
+              <div class="voice-kpi" data-voice-part="kpi" role="button" tabindex="0"><small data-i18n="voice.app.kpi">Fakturováno tento měsíc</small><b>186 400 Kč</b><em data-i18n="voice.app.compare">o 12 % víc než minulý měsíc</em></div>
+              <div class="voice-rows" data-voice-part="rows" role="button" tabindex="0"><span class="voice-row"><span>Pekárna U Mlýna</span><span data-i18n="voice.app.due">termín 8. 1.</span><b>42 950 Kč</b></span><span class="voice-row is-late"><span>Autodílna Beneš</span><span data-i18n="voice.app.late">po termínu 3 dny</span><b>86 100 Kč</b></span><span class="voice-row"><span>Truhlářství Kolář</span><span data-i18n="voice.app.new">nová, dnes</span><b>19 800 Kč</b></span></div>
+              <div class="voice-invoice" data-voice-part="invoice" role="button" tabindex="0"><span data-i18n="voice.app.invoice">Vystavit fakturu</span></div>
+            </div>
+            <div class="voice-pop" role="dialog" aria-labelledby="voice-pop-title" data-voice-pop hidden></div>
+          </div>
+          <div class="voice-side">
+            <h4 data-i18n="voice.list.title">Vaše připomínky</h4>
+            <p data-voice-hint data-i18n="voice.list.hint">Zatím prázdno. Klepněte třeba na to malé tlačítko pod seznamem.</p>
+            <div class="voice-list" aria-live="polite" data-voice-list></div>
+            <div class="voice-out"><p data-voice-out data-i18n="voice.out.start">Stejné tlačítko dostanete do své aplikace. Vy i vaši kolegové.</p><a class="button button-primary" href="#kontakt"><span data-i18n="voice.cta">Probrat váš projekt</span> <span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
+
+        <div class="voice-facts reveal">
+          <div><strong data-i18n="voice.fact1.title">Slovo má celý tým</strong><p data-i18n="voice.fact1.text">Nejlepší postřehy mají lidé, kteří s aplikací pracují každý den. Tlačítko může mít každý z nich.</p></div>
+          <div><strong data-i18n="voice.fact2.title">Nejen chyby, i nápady</strong><p data-i18n="voice.fact2.text">Stejnou cestou pošlete, co by měla aplikace umět dál. U každého nápadu vidíte, co se s ním děje.</p></div>
+          <div><strong data-i18n="voice.fact3.title">Citlivé údaje se zakryjí</strong><p data-i18n="voice.fact3.text">Hesla a údaje, na kterých se domluvíme, se na snímku zakryjí ještě ve vašem prohlížeči.</p></div>
+        </div>
+      </div>
+    </section>
+
     <section class="section portfolio-section" id="prace" aria-labelledby="work-title">
       <div class="shell">
         <div class="section-heading reveal">
-          <p class="section-index">03 <span data-i18n="index.work">Realizace</span></p>
+          <p class="section-index">04 <span data-i18n="index.work">Realizace</span></p>
           <div><p class="eyebrow"><span></span><span data-i18n="work.eyebrow">Vybrané projekty</span></p><h2 id="work-title" data-i18n="work.title">Projekty od webů po vlastní nástroje.</h2></div>
         </div>
         <div class="portfolio-controls reveal" role="group" aria-label="Filtrovat projekty">
@@ -237,7 +299,7 @@
           <button type="button" class="filter-button" data-filter="mobile" aria-pressed="false" data-i18n="filter.mobile">Mobilní</button>
           <button type="button" class="filter-button" data-filter="hardware" aria-pressed="false" data-i18n="filter.hardware">Hardware</button>
           <button type="button" class="filter-button" data-filter="tool" aria-pressed="false" data-i18n="filter.tool">Nástroje</button>
-          <span class="visually-hidden" data-filter-status aria-live="polite">11 projects</span>
+          <span class="visually-hidden" data-filter-status aria-live="polite">9 projects</span>
         </div>
         <div class="portfolio-grid" data-portfolio>
           <article class="project project-featured reveal" data-category="system" data-url="https://www.threes.cz">
@@ -248,19 +310,17 @@
           <article class="project reveal reveal-delay-2" data-category="mobile hardware"><div class="project-media"><img src="images/projects/mvykup.jpg" alt="Mobilní aplikace Mobilní Výkup" loading="lazy"></div><div class="project-content"><p class="project-kicker">03 / MOBILE + HW</p><h3 data-i18n="project.mvykup.title">Mobilní výkup</h3><p data-i18n="project.mvykup">Příjem v terénu, Bluetooth tisk, offline režim a okamžitá synchronizace dat.</p><div class="project-tags"><span>.NET MAUI</span><span>ANDROID</span><span>API</span></div></div></article>
           <article class="project reveal reveal-delay-2" data-category="hardware"><div class="project-media"><img src="images/projects/expedice.jpg" alt="Dotykové rozhraní expedičního terminálu" loading="lazy"></div><div class="project-content"><p class="project-kicker">04 / HARDWARE</p><h3 data-i18n="project.expedition.title">Expediční terminál</h3><p data-i18n="project.expedition">Robustní dotykové pracoviště propojené s váhou, tiskárnou štítků a centrální databází.</p><div class="project-tags"><span>WPF</span><span>SQL</span><span>PRINT</span></div></div></article>
           <article class="project project-wide reveal" data-category="system hardware"><div class="project-media"><img src="images/projects/is1.jpg" alt="Informační systém LuRa IT" loading="lazy"></div><div class="project-content"><p class="project-kicker">05 / ERP</p><h3 data-i18n="project.erp.title">Informační systémy na míru</h3><p data-i18n="project.erp">Od nákupu a skladu po fakturaci, statistiky a napojení na partnerské služby. Jeden spolehlivý základ pro růst firmy.</p><div class="project-tags"><span>ASP.NET</span><span>BLAZOR</span><span>SIGNALR</span></div></div></article>
-          <article class="project reveal" data-category="system" data-url="https://github.com/hanyscz/TrelloToMarkdown"><div class="project-media"><img src="images/projects/trellotomd.png" alt="Rozšíření Trello to Markdown" loading="lazy"></div><div class="project-content"><p class="project-kicker">06 / TOOL</p><h3>Trello to Markdown</h3><p data-i18n="project.trello">Lokální Chrome rozšíření, které exportuje nástěnky a karty do čistého Markdownu.</p><div class="project-tags"><span>EXTENSION</span><span>JAVASCRIPT</span></div><a href="https://github.com/hanyscz/TrelloToMarkdown" target="_blank" rel="noopener" class="project-link"><span data-i18n="project.viewGithub">Zobrazit na GitHubu</span> <b aria-hidden="true">↗</b></a></div></article>
-          <article class="project reveal reveal-delay" data-category="tool"><div class="project-media project-code-media"><img src="images/projects/deepseek-credit-check.png" alt="Dashboard aplikace DeepSeek Credit Checker" loading="lazy"></div><div class="project-content"><p class="project-kicker">07 / WINDOWS + HA</p><h3>DeepSeek Credit Checker</h3><p data-i18n="project.deepseekCredit">Windows aplikace pro tray monitoring zůstatku DeepSeek API: výstrahy, predikce spotřeby, dashboard a integrace do Home Assistanta.</p><div class="project-tags"><span>WPF</span><span>WINDOWS</span><span>HOME ASSISTANT</span></div><a href="https://github.com/hanyscz/DeepSeekCreditCheck" target="_blank" rel="noopener" class="project-link"><span data-i18n="project.viewGithub">Zobrazit na GitHubu</span> <b aria-hidden="true">↗</b></a></div></article>
-          <article class="project reveal reveal-delay-2" data-category="tool"><div class="project-media project-vscode-media"><img src="images/projects/deepseek-account-info.png" alt="Detailní report rozšíření DeepSeek Account Info ve Visual Studio Code" loading="lazy"></div><div class="project-content"><p class="project-kicker">08 / VS CODE</p><h3>DeepSeek Account Info</h3><p data-i18n="project.deepseekAccount">Rozšíření do VS Code, které přímo ve stavovém řádku hlídá zůstatek, spotřebu a dostupnost DeepSeek modelů.</p><div class="project-tags"><span>VSCODE</span><span>TYPESCRIPT</span><span>API</span></div><a href="https://github.com/hanyscz/VSCodeDeepSeekAccountInfo" target="_blank" rel="noopener" class="project-link"><span data-i18n="project.viewGithub">Zobrazit na GitHubu</span> <b aria-hidden="true">↗</b></a></div></article>
-          <article class="project project-wide project-report reveal" data-category="system tool"><div class="project-media report-media"><div class="report-sheet" aria-hidden="true"><span>JSON</span><i></i><i></i><i></i><b>LABEL</b></div><div class="report-output" aria-hidden="true"><span>PDF</span><span>ZPL</span><span>PRINT</span></div></div><div class="project-content"><p class="project-kicker">09 / PREPARING</p><h3>LuRaReport</h3><p data-i18n="project.luraReport">Připravovaný .NET nástroj pro definici, validaci, náhled, export a tisk štítků i dokumentů z JSON šablon a JSON dat.</p><div class="project-tags"><span>.NET</span><span>JSON</span><span>WPF</span><span>PDF / ZPL</span></div><p class="project-upcoming" data-i18n="project.comingSoon">Připravuje se k veřejnému vydání</p></div></article>
-          <article class="project reveal" data-category="hardware"><div class="project-media"><img src="images/projects/prijem.jpg" alt="Příjmový terminál s velkými ovládacími prvky" loading="lazy"></div><div class="project-content"><p class="project-kicker">10 / TOUCH</p><h3 data-i18n="project.intake.title">Příjmový terminál</h3><p data-i18n="project.intake">Velké a přehledné ovládání pro provoz s propojením na databázi i váhu.</p><div class="project-tags"><span>TOUCH</span><span>DATABASE</span><span>SCALE</span></div></div></article>
-          <article class="project project-wildlife reveal" data-category="system"><div class="project-media project-wildlife-media"><img src="images/projects/wis2.png" alt="Informační systém LuRa WebIS pro výkup zvěře" loading="lazy"></div><div class="project-content"><p class="project-kicker">11 / BLAZOR IS</p><h3 data-i18n="project.wildlife.title">Informační systém pro výkup zvěře</h3><p data-i18n="project.wildlife">Moderní Blazor aplikace pro nákup, prodej, sklad a veterinární agendu. Zajišťuje dohledatelnost, detailní logování a tisk dokumentů v jednom provozním systému.</p><div class="project-tags"><span>BLAZOR</span><span>ERP</span><span>TRACEABILITY</span><span>PRINT</span></div></div></article>
+          <article class="project reveal reveal-delay" data-category="tool"><div class="project-media project-code-media"><img src="images/projects/deepseek-credit-check.png" alt="Dashboard aplikace DeepSeek Credit Checker" loading="lazy"></div><div class="project-content"><p class="project-kicker">06 / WINDOWS + HA</p><h3>DeepSeek Credit Checker</h3><p data-i18n="project.deepseekCredit">Windows aplikace pro tray monitoring zůstatku DeepSeek API: výstrahy, predikce spotřeby, dashboard a integrace do Home Assistanta.</p><div class="project-tags"><span>WPF</span><span>WINDOWS</span><span>HOME ASSISTANT</span></div><a href="https://github.com/hanyscz/DeepSeekCreditCheck" target="_blank" rel="noopener" class="project-link"><span data-i18n="project.viewGithub">Zobrazit na GitHubu</span> <b aria-hidden="true">↗</b></a></div></article>
+          <article class="project project-wide project-report reveal" data-category="system tool"><div class="project-media report-media"><div class="report-sheet" aria-hidden="true"><span>JSON</span><i></i><i></i><i></i><b>LABEL</b></div><div class="report-output" aria-hidden="true"><span>PDF</span><span>ZPL</span><span>PRINT</span></div></div><div class="project-content"><p class="project-kicker">07 / PREPARING</p><h3>LuRaReport</h3><p data-i18n="project.luraReport">Připravovaný .NET nástroj pro definici, validaci, náhled, export a tisk štítků i dokumentů z JSON šablon a JSON dat.</p><div class="project-tags"><span>.NET</span><span>JSON</span><span>WPF</span><span>PDF / ZPL</span></div><p class="project-upcoming" data-i18n="project.comingSoon">Připravuje se k veřejnému vydání</p></div></article>
+          <article class="project reveal" data-category="hardware"><div class="project-media"><img src="images/projects/prijem.jpg" alt="Příjmový terminál s velkými ovládacími prvky" loading="lazy"></div><div class="project-content"><p class="project-kicker">08 / TOUCH</p><h3 data-i18n="project.intake.title">Příjmový terminál</h3><p data-i18n="project.intake">Velké a přehledné ovládání pro provoz s propojením na databázi i váhu.</p><div class="project-tags"><span>TOUCH</span><span>DATABASE</span><span>SCALE</span></div></div></article>
+          <article class="project project-wildlife reveal" data-category="system"><div class="project-media project-wildlife-media"><img src="images/projects/wis2.png" alt="Informační systém LuRa WebIS pro výkup zvěře" loading="lazy"></div><div class="project-content"><p class="project-kicker">09 / BLAZOR IS</p><h3 data-i18n="project.wildlife.title">Informační systém pro výkup zvěře</h3><p data-i18n="project.wildlife">Moderní Blazor aplikace pro nákup, prodej, sklad a veterinární agendu. Zajišťuje dohledatelnost, detailní logování a tisk dokumentů v jednom provozním systému.</p><div class="project-tags"><span>BLAZOR</span><span>ERP</span><span>TRACEABILITY</span><span>PRINT</span></div></div></article>
         </div>
       </div>
     </section>
 
     <section class="section process-section" id="postup" aria-labelledby="process-title">
       <div class="shell process-layout">
-        <div class="process-sticky reveal"><p class="section-index">04 <span data-i18n="index.process">Spolupráce</span></p><p class="eyebrow"><span></span><span data-i18n="process.eyebrow">Jak postupujeme</span></p><h2 id="process-title" data-i18n="process.title">Od nápadu k řešení, které vydrží.</h2><p data-i18n="process.intro">Dobrý web ani aplikace nezačíná seznamem technologií. Začíná tím, co potřebujete vyřešit.</p></div>
+        <div class="process-sticky reveal"><p class="section-index">05 <span data-i18n="index.process">Spolupráce</span></p><p class="eyebrow"><span></span><span data-i18n="process.eyebrow">Jak postupujeme</span></p><h2 id="process-title" data-i18n="process.title">Od nápadu k řešení, které vydrží.</h2><p data-i18n="process.intro">Dobrý web ani aplikace nezačíná seznamem technologií. Začíná tím, co potřebujete vyřešit.</p></div>
         <ol class="process-list">
           <li class="reveal"><span>01</span><div><h3 data-i18n="process.discover.title">Poznáme, co potřebujete</h3><p data-i18n="process.discover">Pojmenujeme cíle, uživatele, obsah, data i místa, kde dnes vznikají zdržení nebo chyby.</p></div></li>
           <li class="reveal"><span>02</span><div><h3 data-i18n="process.design.title">Navrhneme správný rozsah</h3><p data-i18n="process.design">Rozhraní, funkce a technický základ, který dává smysl dnes a může růst zítra.</p></div></li>
@@ -313,6 +373,6 @@
   </section>
   <footer class="site-footer"><div class="shell footer-shell"><a class="brand" href="#top" aria-label="LuRa IT Develop — domů"><img class="brand-logo-light" src="images/lura-it-logo.svg" width="72" height="72" alt="LuRa IT Develop"><img class="brand-logo-dark" src="images/lura-it-logo-white.svg" width="72" height="72" alt=""></a><div class="footer-info"><p data-i18n="footer.copy">© 2026 LuRa IT Develop. Software pro skutečný provoz.</p><nav class="footer-legal-links" aria-label="Právní informace"><a href="ochrana-soukromi.html" data-privacy-link data-i18n="footer.privacy">Ochrana soukromí</a><span aria-hidden="true">·</span><a href="#cookie-settings" data-cookie-settings data-i18n="footer.cookies">Nastavení cookies</a></nav></div></div></footer>
   <button class="back-to-top" type="button" aria-label="Zpět nahoru" data-back-to-top>↑</button>
-  <script src="script.js?v=20260921"></script>
+  <script src="script.js?v=20261224"></script>
 </body>
 </html>
