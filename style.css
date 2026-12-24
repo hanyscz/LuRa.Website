@@ -248,10 +248,9 @@ h1, h2, h3 { color: var(--lura-primary); font-family: var(--lura-heading); lette
 .project-link:hover { color: var(--lura-accent-text-strong); }
 .project-link b { font-size: 1rem; }
 .project-upcoming { display: inline-flex; margin-top: 18px; padding: 6px 9px; border: 1px solid var(--lura-accent-300); border-radius: 999px; color: var(--lura-accent-text-strong); background: var(--lura-accent-50); font-size: .64rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.project-code-media img, .project-vscode-media img { height: 100%; object-position: top; }
-.project-code-media, .project-vscode-media, .report-media { display: grid; place-items: center; min-height: 195px; padding: 18px; }
+.project-code-media img { height: 100%; object-position: top; }
+.project-code-media, .report-media { display: grid; place-items: center; min-height: 195px; padding: 18px; }
 .project-code-media { background: var(--lura-primary-soft); }
-.project-vscode-media { background: var(--lura-primary-elevated); }
 .report-media { position: relative; min-height: 255px; overflow: hidden; background: var(--lura-primary-soft); }
 .report-sheet { width: 164px; min-height: 195px; padding: 16px; border: 1px solid var(--lura-border-strong); border-radius: 6px; background: var(--lura-surface); color: var(--lura-primary); box-shadow: 11px 12px 0 rgba(27, 36, 42, .18); transform: rotate(-5deg); }
 .report-sheet span, .report-sheet b { display: block; font-size: .65rem; letter-spacing: .08em; }

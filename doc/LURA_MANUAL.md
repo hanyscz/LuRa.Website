@@ -165,7 +165,7 @@ Statický web: HTML, jeden CSS soubor a čistý JavaScript. Žádný framework a
 | 01 Přístup | – | krátký úvod |
 | 02 Služby | `#sluzby` | čtyři karty: weby a aplikace, mobilní aplikace, hardware, cloud a integrace |
 | 03 Váš hlas | `#vas-hlas` | příběh připomínky, ukázka na vyzkoušení, tři výhody |
-| 04 Realizace | `#prace` | 11 projektů s filtry |
+| 04 Realizace | `#prace` | 9 projektů s filtry |
 | 05 Spolupráce | `#postup` | tři kroky, tmavá sekce |
 | Kontakt | `#kontakt` | dvě kontaktní osoby a formulář |
 
@@ -183,7 +183,7 @@ Ukazuje nástroj pro připomínky, který dáváme zákazníkům do aplikací.
 ### Realizace
 
 - Kategorie určuje `data-category`: `system`, `mobile`, `hardware`, `tool`. Projekt jich může mít víc.
-- Teď: Vše 11, Systémy 6, Mobilní 1, Hardware 4, Nástroje 3.
+- Teď: Vše 9, Systémy 5, Mobilní 1, Hardware 4, Nástroje 2.
 - Rozložení počítá JavaScript po změně filtru, jazyka, velikosti okna a načtení obrázků.
 - LuRaReport je označený jako připravovaný. Neuvádějte ho jako hotový.
 
@@ -207,7 +207,6 @@ Ukazuje nástroj pro připomínky, který dáváme zákazníkům do aplikací.
 
 - Tlačítko „Popsat projekt“ v hlavičce se na užších tabletech láme na dva řádky.
 - Menu nezvýrazňuje sekci, ve které návštěvník právě je. Styl `.is-active` je připravený, chování chybí.
-- Trello to Markdown má štítek TOOL, ale filtruje se jako systém.
 - Předmět a text připraveného e-mailu jsou česky i v anglické verzi.
 - `images/og-brand.svg` má starší slogan.
 - `style.css` používá v ilustraci neexistující proměnnou `--lura-accent-700`, správně má být `--lura-accent-active`.
