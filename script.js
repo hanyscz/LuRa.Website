@@ -188,6 +188,29 @@
     'voice.fact3.text':'Passwords and any data we agree on are masked in the screenshot before it leaves your browser.'
   });
 
+  Object.assign(translations.cs, {
+    'etik.name':'Náš program · LuRa Etiketovačka',
+    'etik.title':'Zvážit. Klepnout. Nalepit.',
+    'etik.lead':'Tisk etiket pro výrobu, balírnu i prodejnu. Etiketu připravíte v kanceláři, obsluha ji vytiskne jedním dotykem.',
+    'etik.point1':'Vážené i kusové zboží, EAN, GS1-128 a QR',
+    'etik.point2':'Tiskne i bez sítě, etikety přenesete na USB',
+    'etik.point3':'Licence je trvalá a rok aktualizací je v ceně',
+    'etik.price':'Zaváděcí cena 9 999 Kč za licenci s jedním terminálem',
+    'etik.primary':'Přejít na etiketovacka.cz',
+    'etik.secondary':'Video, 42 sekund'
+  });
+  Object.assign(translations.en, {
+    'etik.name':'Our product · LuRa Etiketovačka',
+    'etik.title':'Weigh. Tap. Stick.',
+    'etik.lead':'Label printing for production, packing rooms and shops. Prepare the label in the office, print it on the floor with one tap.',
+    'etik.point1':'Weighed and piece goods, EAN, GS1-128 and QR',
+    'etik.point2':'Prints without a network, labels travel on a USB drive',
+    'etik.point3':'Perpetual licence with one year of updates included',
+    'etik.price':'Introductory price CZK 9,999 for a licence with one terminal',
+    'etik.primary':'Go to etiketovacka.cz (in Czech)',
+    'etik.secondary':'Watch the video, 42 seconds'
+  });
+
   const themeToggle = document.querySelector('[data-theme-toggle]');
   const themeIcon = document.querySelector('[data-theme-icon]');
   const themeCopy = {

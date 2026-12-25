@@ -2,7 +2,7 @@
 
 Jediný výchozí dokument pro každého, kdo upravuje web nebo chystá materiály LuRa IT Develop, ať je to člověk, nebo AI agent.
 
-- **Stav k:** 24. 12. 2026
+- **Stav k:** 25. 12. 2026
 - **Část A** platí všude: web, tisk, e-mail, sociální sítě.
 - **Část B** popisuje, jak je postavený web a na co si dát při úpravách pozor.
 - Když se manuál rozejde s kódem, pro web platí kód (`style.css`, `index.html`, `script.js`). Manuál pak opravte.
@@ -147,8 +147,9 @@ Statický web: HTML, jeden CSS soubor a čistý JavaScript. Žádný framework a
 | `style.css` | celý vzhled, proměnné, oba režimy, responzivita |
 | `script.js` | překlady CZ/EN a veškeré chování |
 | `ochrana-soukromi.html`, `privacy.html` | soukromí a cookies, česky a anglicky |
+| `etiketovacka.html` | jen přesměruje na etiketovacka.cz, vedou sem starší videa a příspěvky |
 | `signature.html` | e-mailový podpis, neindexuje se |
-| `images/` | loga, sociální náhled, `projects/` realizace, `uvf/` záběry pro „Váš hlas“ |
+| `images/` | loga, sociální náhled, `projects/` realizace, `uvf/` záběry pro „Váš hlas“, `etiketovacka/` záběry Etiketovačky |
 | `sitemap.xml`, `robots.txt`, `CNAME` | vyhledávače a doména |
 | `build-site.mjs`, `worker/`, `.openai/` | příprava `dist/` pro druhý hosting (ChatGPT Sites) |
 
@@ -165,6 +166,7 @@ Statický web: HTML, jeden CSS soubor a čistý JavaScript. Žádný framework a
 | 01 Přístup | – | krátký úvod |
 | 02 Služby | `#sluzby` | čtyři karty: weby a aplikace, mobilní aplikace, hardware, cloud a integrace |
 | 03 Váš hlas | `#vas-hlas` | příběh připomínky, ukázka na vyzkoušení, tři výhody |
+| Etiketovačka | `#etiketovacka` | náš program, odkaz na samostatný web etiketovacka.cz |
 | 04 Realizace | `#prace` | 9 projektů s filtry |
 | 05 Spolupráce | `#postup` | tři kroky, tmavá sekce |
 | Kontakt | `#kontakt` | dvě kontaktní osoby a formulář |
@@ -179,6 +181,11 @@ Ukazuje nástroj pro připomínky, který dáváme zákazníkům do aplikací.
 - **Ukázka** (`data-voice-play`): smyšlená aplikace, ve které si návštěvník řekne o změnu a schválí ji. Běží jen v prohlížeči a **nic neodesílá**. Vlastní nápad lze přenést do kontaktního formuláře.
 - Firmy a částky v ukázce jsou smyšlené. Záběry v telefonu jsou česky i v anglické verzi.
 - Ukázková aplikace má schválně vlastní barvy (modrou), aby bylo vidět, že je to aplikace zákazníka, ne náš web.
+
+### Etiketovačka
+
+- Program má vlastní web [etiketovacka.cz](https://etiketovacka.cz/) ve vlastním repozitáři. Tady je jen upoutávka.
+- Zaváděcí cena je v `index.html` i dvakrát ve `script.js` (`etik.price`). Musí být stejná jako na etiketovacka.cz.
 
 ### Realizace
 

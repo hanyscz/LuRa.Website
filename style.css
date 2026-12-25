@@ -575,3 +575,23 @@ h1, h2, h3 { color: var(--lura-primary); font-family: var(--lura-heading); lette
   .hero::before { box-shadow: none; }
   .hero-animation .hero-logo-mark { opacity: 1; }
 }
+
+/* LuRa Etiketovačka: odkaz na samostatný web */
+.etik-section { overflow: hidden; border-block: 1px solid var(--lura-border); background: var(--lura-surface); }
+.etik-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 68px; align-items: center; }
+.etik-name { margin-bottom: 18px; color: var(--lura-accent-text); font-weight: 700; }
+.etik-copy h2 { font-size: clamp(2.4rem, 4.6vw, 4.2rem); text-wrap: balance; }
+.etik-lead { margin-top: 22px; color: var(--lura-secondary); font-size: 1.1rem; }
+.etik-copy ul { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.etik-copy li { position: relative; padding-left: 30px; }
+.etik-copy li::before { position: absolute; top: .42em; left: 2px; width: 14px; height: 7px; border: solid var(--lura-accent-text); border-width: 0 0 2.5px 2.5px; content: ""; rotate: -45deg; }
+.etik-price { margin-top: 24px; font-weight: 700; }
+.etik-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.etik-copy a.button-primary { color: #1B242A; }
+.etik-stage { position: relative; display: block; padding-bottom: 54px; }
+.etik-stage img { height: auto; }
+.etik-screen { width: 100%; border: 1px solid var(--lura-border-strong); border-radius: var(--lura-radius-md); box-shadow: var(--lura-shadow-hover); }
+.etik-label { position: absolute; right: -10px; bottom: 0; width: 35%; background: #fff; box-shadow: 0 0 0 1px rgba(27, 36, 42, .2), 0 22px 48px rgba(16, 24, 28, .34); rotate: -2deg; transition: rotate .35s var(--lura-ease), translate .35s var(--lura-ease); }
+.etik-stage:hover .etik-label { rotate: 0deg; translate: 0 -8px; }
+@media (max-width: 980px) { .etik-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; } .etik-label { right: 8px; } }
+@media (prefers-reduced-motion: reduce) { .etik-label { transition: none; } }
