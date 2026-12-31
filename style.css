@@ -247,20 +247,9 @@ h1, h2, h3 { color: var(--lura-primary); font-family: var(--lura-heading); lette
 .project-link { display: inline-flex; gap: 9px; min-height: 44px; align-items: center; margin-top: 12px; color: var(--lura-accent-text); font-size: .82rem; font-weight: 800; }
 .project-link:hover { color: var(--lura-accent-text-strong); }
 .project-link b { font-size: 1rem; }
-.project-upcoming { display: inline-flex; margin-top: 18px; padding: 6px 9px; border: 1px solid var(--lura-accent-300); border-radius: 999px; color: var(--lura-accent-text-strong); background: var(--lura-accent-50); font-size: .64rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 .project-code-media img { height: 100%; object-position: top; }
-.project-code-media, .report-media { display: grid; place-items: center; min-height: 195px; padding: 18px; }
+.project-code-media { display: grid; place-items: center; min-height: 195px; padding: 18px; }
 .project-code-media { background: var(--lura-primary-soft); }
-.report-media { position: relative; min-height: 255px; overflow: hidden; background: var(--lura-primary-soft); }
-.report-sheet { width: 164px; min-height: 195px; padding: 16px; border: 1px solid var(--lura-border-strong); border-radius: 6px; background: var(--lura-surface); color: var(--lura-primary); box-shadow: 11px 12px 0 rgba(27, 36, 42, .18); transform: rotate(-5deg); }
-.report-sheet span, .report-sheet b { display: block; font-size: .65rem; letter-spacing: .08em; }
-.report-sheet span { color: var(--lura-accent-text); }
-.report-sheet i { display: block; height: 6px; margin-top: 13px; background: var(--lura-accent-300); }
-.report-sheet i:nth-of-type(2) { width: 76%; }
-.report-sheet i:nth-of-type(3) { width: 54%; }
-.report-sheet b { margin-top: 49px; padding-top: 8px; border-top: 1px solid var(--lura-border-strong); color: var(--lura-accent-text-strong); }
-.report-output { position: absolute; right: 22px; bottom: 22px; display: flex; flex-direction: column; gap: 5px; }
-.report-output span { padding: 4px 6px; border: 1px solid var(--lura-accent); border-radius: 4px; color: var(--lura-accent); background: var(--lura-primary); font-size: .55rem; font-weight: 700; letter-spacing: .08em; }
 .project-wildlife-media img { object-position: center; }
 
 /* Process */
@@ -575,3 +564,23 @@ h1, h2, h3 { color: var(--lura-primary); font-family: var(--lura-heading); lette
   .hero::before { box-shadow: none; }
   .hero-animation .hero-logo-mark { opacity: 1; }
 }
+
+/* LuRa Etiketovačka: odkaz na samostatný web */
+.etik-section { overflow: hidden; border-block: 1px solid var(--lura-border); background: var(--lura-surface); }
+.etik-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 68px; align-items: center; }
+.etik-name { margin-bottom: 18px; color: var(--lura-accent-text); font-weight: 700; }
+.etik-copy h2 { font-size: clamp(2.4rem, 4.6vw, 4.2rem); text-wrap: balance; }
+.etik-lead { margin-top: 22px; color: var(--lura-secondary); font-size: 1.1rem; }
+.etik-copy ul { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.etik-copy li { position: relative; padding-left: 30px; }
+.etik-copy li::before { position: absolute; top: .42em; left: 2px; width: 14px; height: 7px; border: solid var(--lura-accent-text); border-width: 0 0 2.5px 2.5px; content: ""; rotate: -45deg; }
+.etik-price { margin-top: 24px; font-weight: 700; }
+.etik-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.etik-copy a.button-primary { color: #1B242A; }
+.etik-stage { position: relative; display: block; padding-bottom: 54px; }
+.etik-stage img { height: auto; }
+.etik-screen { width: 100%; border: 1px solid var(--lura-border-strong); border-radius: var(--lura-radius-md); box-shadow: var(--lura-shadow-hover); }
+.etik-label { position: absolute; right: -10px; bottom: 0; width: 35%; background: #fff; box-shadow: 0 0 0 1px rgba(27, 36, 42, .2), 0 22px 48px rgba(16, 24, 28, .34); rotate: -2deg; transition: rotate .35s var(--lura-ease), translate .35s var(--lura-ease); }
+.etik-stage:hover .etik-label { rotate: 0deg; translate: 0 -8px; }
+@media (max-width: 980px) { .etik-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; } .etik-label { right: 8px; } }
+@media (prefers-reduced-motion: reduce) { .etik-label { transition: none; } }
