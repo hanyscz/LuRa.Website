@@ -167,7 +167,7 @@ Statický web: HTML, jeden CSS soubor a čistý JavaScript. Žádný framework a
 | 02 Služby | `#sluzby` | čtyři karty: weby a aplikace, mobilní aplikace, hardware, cloud a integrace |
 | 03 Váš hlas | `#vas-hlas` | příběh připomínky, ukázka na vyzkoušení, tři výhody |
 | Etiketovačka | `#etiketovacka` | náš program, odkaz na samostatný web etiketovacka.cz |
-| 04 Realizace | `#prace` | 9 projektů s filtry |
+| 04 Realizace | `#prace` | 8 projektů s filtry |
 | 05 Spolupráce | `#postup` | tři kroky, tmavá sekce |
 | Kontakt | `#kontakt` | dvě kontaktní osoby a formulář |
 
@@ -185,14 +185,13 @@ Ukazuje nástroj pro připomínky, který dáváme zákazníkům do aplikací.
 ### Etiketovačka
 
 - Program má vlastní web [etiketovacka.cz](https://etiketovacka.cz/) ve vlastním repozitáři. Tady je jen upoutávka.
-- Zaváděcí cena je v `index.html` i dvakrát ve `script.js` (`etik.price`). Musí být stejná jako na etiketovacka.cz.
+- Zaváděcí ceny licencí Solo a Komplet jsou v `index.html` i dvakrát ve `script.js` (`etik.price`). Ověřte je podle [ceníku](https://etiketovacka.cz/#cena).
 
 ### Realizace
 
 - Kategorie určuje `data-category`: `system`, `mobile`, `hardware`, `tool`. Projekt jich může mít víc.
-- Teď: Vše 9, Systémy 5, Mobilní 1, Hardware 4, Nástroje 2.
+- Teď: Vše 8, Systémy 4, Mobilní 1, Hardware 4, Nástroje 1.
 - Rozložení počítá JavaScript po změně filtru, jazyka, velikosti okna a načtení obrázků.
-- LuRaReport je označený jako připravovaný. Neuvádějte ho jako hotový.
 
 ## B3. Chování
 
